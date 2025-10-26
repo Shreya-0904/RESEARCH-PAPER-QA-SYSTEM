@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn[standard]>=0.24
+pydantic>=2.5
+python-multipart>=0.0.9
+sentence-transformers>=2.7.0
+faiss-cpu>=1.7.4
+pypdf>=4.2.0
+numpy>=1.26
+openai>=1.40.0
+pdfminer.six>=20221105
+regex>=2024.5.15
